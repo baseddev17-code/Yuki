@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yukidama Coin - The Avalanche of Good Vibes</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.globe.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700;900&display=swap');
+        body {
+            font-family: 'Montserrat', sans-serif;
+            overflow-x: hidden;
+        }
+        .frost-effect {
+            background: rgba(255, 255, 255, 0.3);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .snowflake {
+            position: absolute;
+            background: white;
+            border-radius: 50%;
+            filter: blur(1px);
+            pointer-events: none;
+        }
+</style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        glacier: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            200: '#bae6fd',
+                            300: '#7dd3fc',
+                            400: '#38bdf8',
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                            700: '#0369a1',
+                            800: '#075985',
+                            900: '#0c4a6e',
+                        },
+                        snow: {
+                            50: '#f8fafc',
+                            100: '#f1f5f9',
+                            200: '#e2e8f0',
+                            300: '#cbd5e1',
+                            400: '#94a3b8',
+                            500: '#64748b',
+                            600: '#475569',
+                            700: '#334155',
+                            800: '#1e293b',
+                            900: '#0f172a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gradient-to-b from-glacier-800 to-glacier-600 text-glacier-100 min-h-screen" id="vanta-bg">
+<!-- Main Yukidama Image -->
+<div class="absolute top-16 right-4 pointer-events-none z-10 w-48 h-48 md:w-64 md:h-64">
+<img src="https://huggingface.co/spaces/saltysugar21/undefined/resolve/main/images/ChatGPT%20Image%20Oct%2021,%202025,%2011_16_30%20PM-Photoroom.png" 
+alt="Yukidama Coin" 
+class="w-full h-full object-contain animate-float">
+</div>
+<!-- Snowflakes -->
+<div id="snowflakes-container"></div>
+<!-- Navigation -->
+    <nav class="frost-effect py-4 px-6 fixed w-full z-50">
+<div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <a href="/" class="flex items-center">
+                    <img src="https://huggingface.co/spaces/saltysugar21/undefined/resolve/main/images/671df5275f824476bde27e42354a3359-Photoroom.png" 
+                         alt="Yukidama Logo" 
+                         class="h-8 mr-2">
+                    <span class="text-xl font-bold tracking-tighter">YUKIDAMA</span>
+                </a>
+            </div>
+<button class="md:hidden">
+                <i data-feather="menu"></i>
+            </button>
+        </div>
+    </nav>
+    <style>
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+.animate-float {
+            animation: float 3s ease-in-out infinite;
+        }
+    </style>
+    <!-- Hero Section -->
+    <section class="pt-48 pb-20 px-6">
+<div class="container mx-auto text-center">
+            <h1 class="text-5xl md:text-7xl font-black mb-6 leading-tight pt-16 md:pt-0">
+The <span class="text-glacier-300">Avalanche</span><br>
+                of Good <span class="text-glacier-300">Vibes</span>
+            </h1>
+                        <p class="text-xl md:text-2xl max-w-3xl mx-auto mb-10 text-snow-100 font-medium">
+$YUKI - Where memes gain momentum and small ideas become unstoppable forces
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="https://t.me/yukidama" target="_blank" class="bg-glacier-500 hover:bg-glacier-600 text-white font-bold py-3 px-8 rounded-full transition transform hover:scale-105 shadow-lg">
+                    Join The Igloo
+                </a>
+                <a href="https://app.uniswap.org/swap?outputCurrency=0x123...yukidama" target="_blank" class="frost-effect border-2 border-glacier-500 hover:bg-glacier-500/20 font-bold py-3 px-8 rounded-full transition transform hover:scale-105">
+                    Buy $YUKI
+                </a>
+</div>
+            <div class="mt-16 flex flex-col items-center">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+</div>
+</div>
+</div>
+    </section>
+
+    <!-- Origin Story -->
+    <section class="py-20 px-6 bg-glacier-800/50">
+        <div class="container mx-auto max-w-5xl">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <h2 class="text-4xl font-bold mb-6">
+                        <span class="text-glacier-300">Origin Story</span> — The First Roll
+                    </h2>
+                    <p class="text-lg mb-6 text-snow-100">
+In the quiet chill of crypto winter, a single snowball of code rolled onto the blockchain. It was small, playful, and pure — a meme born not of greed, but of joy.
+                    </p>
+                    <p class="text-lg text-snow-100">
+That snowball was called Yukidama ("snowball" in Japanese). It started as a joke shared between friends. Then it rolled. Each tweet, each meme, each new believer added another flake of snow. And soon, the Snowball Effect began — a community-driven force that no chart could predict.
+                    </p>
+                </div>
+                <div class="md:w-1/2 flex flex-col items-center">
+                    <img src="https://huggingface.co/spaces/saltysugar21/undefined/resolve/main/images/ChatGPT%20Image%20Oct%2021,%202025,%2011_17_13%20PM.png" 
+                         alt="Yukidama Coin" 
+                         class="w-64 h-auto object-contain rounded-xl mx-auto">
+<div class="frost-effect p-8 rounded-xl mt-8 w-full">
+<div class="mt-6 flex items-center">
+<div class="bg-glacier-500/40 p-3 rounded-full mr-4 hover:bg-glacier-500/60 transition-all duration-300 shadow-lg">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-wind text-glacier-100 hover:scale-110 transition-transform"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"></path></svg>
+                            </div>
+<div>
+                                <h3 class="font-bold text-lg">The Snowball Effect</h3>
+                                <p class="text-snow-300">Small actions compound into massive impact</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Vision Section -->
+    <section class="py-20 px-6">
+        <div class="container mx-auto max-w-5xl text-center">
+            <h2 class="text-4xl font-bold mb-4">
+                <span class="text-glacier-300">Vision</span> — From Meme to Momentum
+            </h2>
+            <p class="text-xl mb-16 max-w-3xl mx-auto text-snow-100 font-medium">
+Yukidama isn't just another coin. It's a living metaphor for viral growth.
+            </p>
+            <div class="flex justify-center mb-16 max-w-4xl mx-auto">
+                <img src="https://huggingface.co/spaces/saltysugar21/undefined/resolve/main/images/ChatGPT%20Image%20Oct%2024,%202025,%2011_29_58%20PM.png" 
+                     alt="Yukidama Vision" 
+                     class="w-64 h-auto object-contain rounded-xl">
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+                <div class="frost-effect p-8 rounded-xl hover:bg-glacier-700/50 transition">
+<div class="bg-glacier-500/40 p-4 rounded-full inline-block mb-4 hover:bg-glacier-500/60 transition-all duration-300 shadow-lg">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-users text-glacier-100 hover:scale-110 transition-transform"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+</div>
+<h3 class="text-xl font-bold mb-3">Community Energy</h3>
+                    <p class="text-snow-100">Turn collective enthusiasm into measurable motion and growth.</p>
+</div>
+                <div class="frost-effect p-8 rounded-xl hover:bg-glacier-700/50 transition">
+<div class="bg-glacier-500/40 p-4 rounded-full inline-block mb-4 hover:bg-glacier-500/60 transition-all duration-300 shadow-lg">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-trending-up text-glacier-100 hover:scale-110 transition-transform"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>
+</div>
+<h3 class="text-xl font-bold mb-3">Memetic Velocity</h3>
+                    <p class="text-snow-100">Transform viral content into sustainable market dynamics.</p>
+</div>
+                <div class="frost-effect p-8 rounded-xl hover:bg-glacier-700/50 transition">
+<div class="bg-glacier-500/40 p-4 rounded-full inline-block mb-4 hover:bg-glacier-500/60 transition-all duration-300 shadow-lg">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-heart text-glacier-100 hover:scale-110 transition-transform"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+</div>
+<h3 class="text-xl font-bold mb-3">Joyful Momentum</h3>
+                    <p class="text-snow-100">Prove that fun and positivity can drive real economic impact.</p>
+</div>
+            </div>
+        </div>
+    </section>
+    <!-- Snowball Effect Model -->
+    <section class="py-20 px-6 bg-glacier-800/50">
+        <div class="container mx-auto max-w-5xl">
+            <div class="flex justify-center mb-8">
+                <img src="https://huggingface.co/spaces/saltysugar21/undefined/resolve/main/images/ChatGPT Image Oct 24, 2025, 11_43_49 PM.png" 
+                     alt="Snowball Effect" 
+                     class="w-64 h-auto object-contain rounded-xl">
+            </div>
+<h2 class="text-4xl font-bold mb-16 text-center">
+                The <span class="text-glacier-300">Snowball Effect</span> Model
+            </h2>
+            
+            <div class="overflow-x-auto">
+                <table class="w-full frost-effect rounded-xl overflow-hidden">
+                    <thead>
+                        <tr class="border-b border-glacier-700">
+                            <th class="py-4 px-6 text-left">Element</th>
+                            <th class="py-4 px-6 text-left">Meaning</th>
+                            <th class="py-4 px-6 text-left">Effect</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-b border-glacier-700 hover:bg-glacier-700/50 transition">
+                            <td class="py-4 px-6 font-bold">Flake</td>
+                            <td class="py-4 px-6">A meme, post, or holder</td>
+                            <td class="py-4 px-6">Adds new snow</td>
+                        </tr>
+                        <tr class="border-b border-glacier-700 hover:bg-glacier-700/50 transition">
+                            <td class="py-4 px-6 font-bold">Roll</td>
+                            <td class="py-4 px-6">Collective engagement</td>
+                            <td class="py-4 px-6">Increases surface area</td>
+                        </tr>
+                        <tr class="border-b border-glacier-700 hover:bg-glacier-700/50 transition">
+                            <td class="py-4 px-6 font-bold">Momentum</td>
+                            <td class="py-4 px-6">Organic virality</td>
+                            <td class="py-4 px-6">Accelerates growth</td>
+                        </tr>
+                        <tr class="hover:bg-glacier-700/50 transition">
+                            <td class="py-4 px-6 font-bold">Avalanche</td>
+                            <td class="py-4 px-6">Mass attention + adoption</td>
+                            <td class="py-4 px-6">Exponential impact</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="mt-12 text-center">
+                <p class="text-2xl font-bold text-glacier-300 mb-4">Every flake counts. Every holder helps. Every meme fuels motion.</p>
+                <p class="text-xl font-bold">That's how we roll.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Section -->
+    <section class="py-20 px-6">
+        <div class="container mx-auto max-w-5xl">
+            <h2 class="text-4xl font-bold mb-16 text-center">
+                <span class="text-glacier-300">Community</span> — The Avalanche in Motion
+            </h2>
+            
+            <div class="grid md:grid-cols-2 gap-8 mb-12">
+                <div class="frost-effect p-8 rounded-xl">
+                    <h3 class="text-2xl font-bold mb-4">Meet The Snowrollers</h3>
+                    <p class="text-lg mb-6 text-snow-200">
+                        At the heart of $YUKI is its people — the Snowrollers. Each one adds their own flake to the movement, making the snowball bigger, brighter, and faster.
+                    </p>
+                    <button class="bg-glacier-500 hover:bg-glacier-600 text-white font-bold py-3 px-6 rounded-full transition transform hover:scale-105">
+                        Join The Igloo <i data-feather="arrow-right" class="ml-2 inline"></i>
+                    </button>
+                </div>
+                <div class="frost-effect p-8 rounded-xl">
+                    <h3 class="text-2xl font-bold mb-4">Community Culture</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-center">
+                            <div class="bg-glacier-500/20 p-2 rounded-full mr-3">
+                                <i data-feather="check" class="text-glacier-300"></i>
+                            </div>
+                            <span>fun > fear</span>
+                        </li>
+                        <li class="flex items-center">
+                            <div class="bg-glacier-500/20 p-2 rounded-full mr-3">
+                                <i data-feather="check" class="text-glacier-300"></i>
+                            </div>
+                            <span>creativity > charts</span>
+                        </li>
+                        <li class="flex items-center">
+                            <div class="bg-glacier-500/20 p-2 rounded-full mr-3">
+                                <i data-feather="check" class="text-glacier-300"></i>
+                            </div>
+                            <span>collaboration > competition</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="frost-effect rounded-xl p-8 hovered-element">
+                <h3 class="text-2xl font-bold mb-6 text-center">Community Glossary</h3>
+                <div class="grid md:grid-cols-3 gap-6 hovered-element">
+                    <div class="text-center hovered-element">
+                        <div class="bg-glacier-500/20 p-4 rounded-full inline-block mb-3 hovered-element">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-home text-glacier-300 hovered-element"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" class="hovered-element"></path><polyline points="9 22 9 12 15 12 15 22" class="hovered-element"></polyline></svg>
+                        </div>
+                        <h4 class="font-bold hovered-element">The Igloo</h4>
+                                <p class="text-sm text-snow-200 hovered-element">Main chat hub, always warm and welcoming</p>
+</div>
+                    <div class="text-center hovered-element">
+                        <div class="bg-glacier-500/20 p-4 rounded-full inline-block mb-3 hovered-element">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-activity text-glacier-300 hovered-element"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+                        </div>
+                        <h4 class="font-bold hovered-element">Avalanche Events</h4>
+                                <p class="text-sm text-snow-200 hovered-element">Viral meme pushes or coordinated actions</p>
+</div>
+                    <div class="text-center">
+                        <div class="bg-glacier-500/20 p-4 rounded-full inline-block mb-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-zap text-glacier-300"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                        </div>
+<h4 class="font-bold">Meltdowns</h4>
+                                <p class="text-sm text-snow-200">Token burns (rare, celebrated)</p>
+</div>
+                    <div class="text-center hovered-element">
+                        <div class="bg-glacier-500/20 p-4 rounded-full inline-block mb-3 hovered-element">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-cloud-snow text-glacier-300"><path d="M20 17.58A5 5 0 0 0 18 8h-1.26A8 8 0 1 0 4 16.25"></path><line x1="8" y1="16" x2="8.01" y2="16"></line><line x1="8" y1="20" x2="8.01" y2="20" class="hovered-element"></line><line x1="12" y1="18" x2="12.01" y2="18"></line><line x1="12" y1="22" x2="12.01" y2="22"></line><line x1="16" y1="16" x2="16.01" y2="16"></line><line x1="16" y1="20" x2="16.01" y2="20"></line></svg>
+                        </div>
+                        <h4 class="font-bold hovered-element">Snowstorms</h4>
+                                <p class="text-sm text-snow-200 hovered-element">Meme contests, airdrops, or blitz campaigns</p>
+</div>
+                    <div class="text-center hovered-element">
+                        <div class="bg-glacier-500/20 p-4 rounded-full inline-block mb-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-users text-glacier-300"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                        </div>
+<h4 class="font-bold">Snowrollers</h4>
+                                <p class="text-sm text-snow-200">$YUKI community members</p>
+</div>
+                    <div class="text-center hovered-element">
+                        <div class="bg-glacier-500/20 p-4 rounded-full inline-block mb-3">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-code text-glacier-300"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                        </div>
+<h4 class="font-bold">Frost Founders</h4>
+                                <p class="text-sm text-snow-200">Development team</p>
+</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Roadmap -->
+    <section class="py-20 px-6 bg-glacier-800/50">
+        <div class="container mx-auto max-w-5xl">
+            <h2 class="text-4xl font-bold mb-16 text-center">
+                <span class="text-glacier-300">Roadmap</span> — The Path Downhill
+            </h2>
+            
+            <div class="relative">
+                <!-- Vertical line -->
+                <div class="absolute left-4 md:left-1/2 h-full w-0.5 bg-glacier-500/50 transform -translate-x-1/2"></div>
+                
+                <!-- Roadmap items -->
+                <div class="space-y-12">
+                    <!-- Phase 1 -->
+                    <div class="relative flex flex-col md:flex-row items-center md:odd:flex-row-reverse">
+                        <div class="absolute left-4 md:left-1/2 h-4 w-4 rounded-full bg-glacier-400 transform -translate-x-1/2"></div>
+                        <div class="md:w-5/12"></div>
+                        <div class="md:w-5/12 mt-8 md:mt-0">
+                            <div class="frost-effect p-8 rounded-xl">
+                                <div class="flex items-center mb-4">
+                                    <span class="bg-glacier-500 text-white py-1 px-3 rounded-full text-sm font-bold">PHASE 1</span>
+                                    <span class="ml-3 text-glacier-300 font-bold">The First Roll</span>
+                                </div>
+                                <ul class="space-y-2">
+                                    <li class="flex items-start">
+                                        <i data-feather="check-circle" class="text-glacier-300 mr-2 mt-1"></i>
+                                        <span>Launch + Community Seeding</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i data-feather="check-circle" class="text-glacier-300 mr-2 mt-1"></i>
+                                        <span>Meme & Lore Creation</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i data-feather="check-circle" class="text-glacier-300 mr-2 mt-1"></i>
+                                        <span>Listing on DEX</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Phase 2 -->
+                    <div class="relative flex flex-col md:flex-row items-center md:odd:flex-row-reverse">
+                        <div class="absolute left-4 md:left-1/2 h-4 w-4 rounded-full bg-glacier-400 transform -translate-x-1/2"></div>
+                        <div class="md:w-5/12"></div>
+                        <div class="md:w-5/12 mt-8 md:mt-0">
+                            <div class="frost-effect p-8 rounded-xl">
+                                <div class="flex items-center mb-4">
+                                    <span class="bg-glacier-500 text-white py-1 px-3 rounded-full text-sm font-bold">PHASE 2</span>
+                                    <span class="ml-3 text-glacier-300 font-bold">The Snowball Effect</span>
+                                </div>
+                                <ul class="space-y-2">
+                                    <li class="flex items-start">
+                                        <i data-feather="circle" class="text-glacier-300/50 mr-2 mt-1"></i>
+                                        <span>Partnerships with meme influencers</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i data-feather="circle" class="text-glacier-300/50 mr-2 mt-1"></i>
+                                        <span>"Avalanche Events" for viral growth</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i data-feather="circle" class="text-glacier-300/50 mr-2 mt-1"></i>
+                                        <span>Listing on Tier 2 CEX</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Phase 3 -->
+                    <div class="relative flex flex-col md:flex-row items-center md:odd:flex-row-reverse">
+                        <div class="absolute left-4 md:left-1/2 h-4 w-4 rounded-full bg-glacier-400 transform -translate-x-1/2"></div>
+                        <div class="md:w-5/12"></div>
+                        <div class="md:w-5/12 mt-8 md:mt-0">
+                            <div class="frost-effect p-8 rounded-xl">
+                                <div class="flex items-center mb-4">
+                                    <span class="bg-glacier-500 text-white py-1 px-3 rounded-full text-sm font-bold">PHASE 3</span>
+                                    <span class="ml-3 text-glacier-300 font-bold">The Avalanche</span>
+                                </div>
+                                <ul class="space-y-2">
+                                    <li class="flex items-start">
+                                        <i data-feather="circle" class="text-glacier-300/50 mr-2 mt-1"></i>
+                                        <span>Brand collaborations</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i data-feather="circle" class="text-glacier-300/50 mr-2 mt-1"></i>
+                                        <span>$YUKI NFTs & Game integrations</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i data-feather="circle" class="text-glacier-300/50 mr-2 mt-1"></i>
+                                        <span>Avalanche Foundation Fund</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ethos -->
+    <section class="py-20 px-6">
+        <div class="container mx-auto max-w-3xl text-center">
+            <div class="frost-effect p-12 rounded-xl">
+                <i data-feather="moon" class="text-glacier-300 w-12 h-12 mx-auto mb-6"></i>
+                <h2 class="text-4xl font-bold mb-8">The Ethos</h2>
+                <p class="text-xl mb-8 text-snow-100">
+Yukidama isn't about timing the top or bottom — it's about rolling together.
+                </p>
+                <p class="text-lg mb-8 text-snow-100">
+It's proof that in a space obsessed with profit, joy can still move mountains.
+                </p>
+                <p class="text-2xl font-bold text-glacier-300">
+                    Because when a community believes, when memes compound, and when momentum becomes identity — a snowball becomes an avalanche.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slogans -->
+    <section class="py-16 px-6 bg-glacier-800/50">
+        <div class="container mx-auto">
+            <h2 class="text-3xl font-bold mb-12 text-center">
+                Taglines <span class="text-glacier-300">/</span> Social Slogans
+            </h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="frost-effect p-6 rounded-lg hover:bg-glacier-700/50 transition">
+                    <p class="text-lg font-bold">"We don't pump. We roll."</p>
+                </div>
+                <div class="frost-effect p-6 rounded-lg hover:bg-glacier-700/50 transition">
+                    <p class="text-lg font-bold">"From flake to fame."</p>
+                </div>
+                <div class="frost-effect p-6 rounded-lg hover:bg-glacier-700/50 transition">
+                    <p class="text-lg font-bold">"Built by hands, rolled by hearts."</p>
+                </div>
+                <div class="frost-effect p-6 rounded-lg hover:bg-glacier-700/50 transition">
+                    <p class="text-lg font-bold">"The colder it gets, the faster we grow."</p>
+                </div>
+                <div class="frost-effect p-6 rounded-lg hover:bg-glacier-700/50 transition">
+                    <p class="text-lg font-bold">"$YUKI — the meme that moves mountains"</p>
+                </div>
+                <div class="frost-effect p-6 rounded-lg hover:bg-glacier-700/50 transition">
+                    <p class="text-lg font-bold">"You can't stop an avalanche."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-20 px-6">
+        <div class="container mx-auto max-w-4xl text-center">
+            <h2 class="text-4xl font-bold mb-6">Ready to <span class="text-glacier-300">Roll</span>?</h2>
+            <p class="text-xl mb-10 max-w-2xl mx-auto text-snow-100 font-medium">
+Join the avalanche of good vibes and be part of something that's growing bigger every day.
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                    <a href="https://app.uniswap.org/swap?outputCurrency=0x123...yukidama" target="_blank" class="bg-glacier-500 hover:bg-glacier-600 text-white font-bold py-4 px-10 rounded-full transition transform hover:scale-105 shadow-lg text-lg">
+                    Buy $YUKI Now
+                </a>
+                <a href="https://t.me/yukidama" target="_blank" class="frost-effect border-2 border-glacier-500 hover:bg-glacier-500/20 font-bold py-4 px-10 rounded-full transition transform hover:scale-105 text-lg">
+                    Join The Igloo
+                </a>
+</div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-6 bg-glacier-900/80">
+        <div class="container mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+            <div class="flex items-center space-x-2 mb-6 md:mb-0">
+                <a href="/" class="flex items-center">
+                    <img src="https://huggingface.co/spaces/saltysugar21/undefined/resolve/main/images/671df5275f824476bde27e42354a3359-Photoroom.png" 
+                         alt="Yukidama Logo" 
+                         class="h-8 mr-2">
+                    <span class="text-xl font-bold tracking-tighter">YUKIDAMA</span>
+                </a>
+            </div>
+            <div class="flex space-x-6">
+                <a href="https://discord.gg/yukidama" target="_blank" class="hover:text-glacier-300 transition">
+                    <i data-feather="discord"></i>
+                </a>
+                <a href="https://t.me/yukidama" target="_blank" class="hover:text-glacier-300 transition">
+                    <i data-feather="telegram"></i>
+                </a>
+                <a href="https://twitter.com/yukidamacoin" target="_blank" class="hover:text-glacier-300 transition">
+                    <i data-feather="twitter"></i>
+                </a>
+            </div>
+</div>
+            <div class="border-t border-glacier-800 mt-8 pt-8 text-center text-snow-300">
+<p>© 2025 Yukidama Coin. All rights reserved.</p>
+<p class="mt-2 text-sm">"It started as a snowball... and became an avalanche."</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Set up snow container behind content
+        const snowContainer = document.getElementById('snowflakes-container');
+        snowContainer.style.position = 'fixed';
+        snowContainer.style.top = '0';
+        snowContainer.style.left = '0';
+        snowContainer.style.width = '100%';
+        snowContainer.style.height = '100%';
+        snowContainer.style.pointerEvents = 'none';
+        snowContainer.style.zIndex = '-1';
+
+        // Initialize Vanta.js globe effect
+        VANTA.GLOBE({
+            el: "#vanta-bg",
+            mouseControls: true,
+            touchControls: true,
+            gyroControls: false,
+            minHeight: 200.00,
+            minWidth: 200.00,
+            scale: 1.00,
+            scaleMobile: 1.00,
+            color: 0x0ea5e9,
+            backgroundColor: 0x0369a1,
+            size: 0.8
+        });
+        // Create snowflakes with more organic movement
+        function createSnowflakes() {
+            const container = document.getElementById('snowflakes-container');
+            const snowflakeCount = 100;
+            
+            for (let i = 0; i < snowflakeCount; i++) {
+                const snowflake = document.createElement('div');
+                snowflake.classList.add('snowflake');
+                
+                // Random size between 1px and 6px
+                const size = Math.random() * 5 + 1;
+                snowflake.style.width = `${size}px`;
+                snowflake.style.height = `${size}px`;
+                
+                // Random starting position
+                snowflake.style.left = `${Math.random() * 100}vw`;
+                snowflake.style.top = `${Math.random() * -100}px`;
+                
+                // Random opacity
+                snowflake.style.opacity = Math.random() * 0.8 + 0.2;
+                
+                // Random animation
+                const duration = Math.random() * 15 + 10;
+                const delay = Math.random() * 10;
+                
+                // Create keyframes for unique path
+                const keyframes = `
+                    @keyframes snowflake-fall-${i} {
+                        0% {
+                            transform: translateX(0) translateY(0);
+                        }
+                        100% {
+                            transform: translateX(${Math.random() * 200 - 100}px) translateY(100vh);
+                        }
+                    }
+                `;
+                
+                // Add stylesheet with keyframes
+                const style = document.createElement('style');
+                style.innerHTML = keyframes;
+                document.head.appendChild(style);
+                
+                snowflake.style.animation = `snowflake-fall-${i} ${duration}s linear ${delay}s infinite`;
+                
+                container.appendChild(snowflake);
+            }
+        }
+// Initialize everything when DOM is loaded
+        document.addEventListener('DOMContentLoaded', function() {
+            feather.replace();
+            createSnowflakes();
+            
+            // Bouncing animation for Yukidama image
+            const yuki = document.getElementById('bouncing-yuki');
+});
+</script>
+</body>
+</html>
